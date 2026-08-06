@@ -146,7 +146,7 @@ export function NewAppointmentDialog({
                       type="button"
                       onClick={() => setSelectedSlot(slot.startTime)}
                       className={cn(
-                        "rounded-md border px-2 py-1.5 text-sm font-medium transition-colors focus-ring",
+                        "cursor-pointer rounded-md border px-2 py-1.5 text-sm font-medium transition-colors focus-ring",
                         selectedSlot === slot.startTime
                           ? "border-primary bg-primary/10 text-primary"
                           : "border-border hover:bg-muted"
@@ -185,7 +185,7 @@ export function NewAppointmentDialog({
                           setCustomerResults([]);
                         }}
                         className={cn(
-                          "flex w-full items-center justify-between px-3 py-2 text-left text-sm hover:bg-muted",
+                          "flex w-full cursor-pointer items-center justify-between px-3 py-2 text-left text-sm hover:bg-muted",
                           customerId === c.id && "bg-primary/10"
                         )}
                       >

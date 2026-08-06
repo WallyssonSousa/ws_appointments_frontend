@@ -87,7 +87,7 @@ export default function AgendaPage() {
           <button
             type="button"
             onClick={() => setDate(addDaysISO(date, -1))}
-            className="rounded-md p-2 text-secondary hover:bg-muted focus-ring"
+            className="cursor-pointer rounded-md p-2 text-secondary hover:bg-muted focus-ring"
             aria-label="Dia anterior"
           >
             <ChevronLeft className="h-4.5 w-4.5" />
@@ -98,7 +98,7 @@ export default function AgendaPage() {
           <button
             type="button"
             onClick={() => setDate(addDaysISO(date, 1))}
-            className="rounded-md p-2 text-secondary hover:bg-muted focus-ring"
+            className="cursor-pointer rounded-md p-2 text-secondary hover:bg-muted focus-ring"
             aria-label="Próximo dia"
           >
             <ChevronRight className="h-4.5 w-4.5" />

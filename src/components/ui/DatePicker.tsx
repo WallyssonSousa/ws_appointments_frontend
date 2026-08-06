@@ -30,7 +30,7 @@ export function DatePicker({
       <button
         type="button"
         onClick={() => setOpen((v) => !v)}
-        className="flex w-full items-center gap-2 rounded-md border border-border bg-surface px-3 py-2 text-sm text-left focus-ring hover:border-border-strong"
+        className="flex w-full cursor-pointer items-center gap-2 rounded-md border border-border bg-surface px-3 py-2 text-sm text-left focus-ring hover:border-border-strong"
       >
         <CalendarDays className="h-4 w-4 text-muted-foreground shrink-0" />
         <span className={cn(!value && "text-muted-foreground")}>

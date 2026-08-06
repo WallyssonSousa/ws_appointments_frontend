@@ -52,7 +52,7 @@ export function Calendar({
         <button
           type="button"
           onClick={() => setMonth(subMonths(activeMonth, 1))}
-          className="rounded-md p-1.5 text-muted-foreground hover:bg-muted hover:text-foreground focus-ring"
+          className="cursor-pointer rounded-md p-1.5 text-muted-foreground hover:bg-muted hover:text-foreground focus-ring"
           aria-label="Mês anterior"
         >
           <ChevronLeft className="h-4 w-4" />
@@ -61,7 +61,7 @@ export function Calendar({
         <button
           type="button"
           onClick={() => setMonth(addMonths(activeMonth, 1))}
-          className="rounded-md p-1.5 text-muted-foreground hover:bg-muted hover:text-foreground focus-ring"
+          className="cursor-pointer rounded-md p-1.5 text-muted-foreground hover:bg-muted hover:text-foreground focus-ring"
           aria-label="Próximo mês"
         >
           <ChevronRight className="h-4 w-4" />
@@ -85,7 +85,7 @@ export function Calendar({
               type="button"
               onClick={() => onSelect?.(day)}
               className={cn(
-                "relative flex h-9 w-full items-center justify-center rounded-md text-sm transition-colors focus-ring",
+                "relative flex h-9 w-full cursor-pointer items-center justify-center rounded-md text-sm transition-colors focus-ring",
                 inMonth ? "text-foreground" : "text-muted-foreground/40",
                 isSelected
                   ? "bg-primary text-white font-semibold"

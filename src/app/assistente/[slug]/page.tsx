@@ -123,7 +123,7 @@ export default function PublicAssistantPage() {
                       <button
                         key={opt}
                         onClick={() => send(opt)}
-                        className="rounded-full border border-border-strong px-3 py-1.5 text-xs font-medium hover:bg-muted"
+                        className="cursor-pointer rounded-full border border-border-strong px-3 py-1.5 text-xs font-medium hover:bg-muted"
                       >
                         {opt}
                       </button>

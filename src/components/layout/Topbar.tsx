@@ -21,7 +21,7 @@ export function Topbar({ title, onMenuClick }: { title?: string; onMenuClick?: (
         <button
           type="button"
           onClick={onMenuClick}
-          className="rounded-md p-2 text-secondary hover:bg-muted lg:hidden focus-ring"
+          className="cursor-pointer rounded-md p-2 text-secondary hover:bg-muted lg:hidden focus-ring"
           aria-label="Abrir menu"
         >
           <Menu className="h-5 w-5" />

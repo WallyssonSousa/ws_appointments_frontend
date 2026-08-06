@@ -1,7 +1,7 @@
 import { getInitials } from "@/lib/utils";
 import { cn } from "@/lib/utils";
 
-const COLORS = ["#B5502F", "#2F5D50", "#6B5B4D", "#B9791F", "#3F7D58"];
+const COLORS = ["#6E1F2B", "#2F5D50", "#6B5B4D", "#B9791F", "#3F7D58"];
 
 function colorFor(name: string): string {
   let hash = 0;

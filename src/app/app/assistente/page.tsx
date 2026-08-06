@@ -149,7 +149,7 @@ export default function AssistantPage() {
                     type="button"
                     onClick={() => toggleOption(option)}
                     className={cn(
-                      "rounded-md border px-3 py-2.5 text-left text-sm font-medium transition-colors focus-ring",
+                      "cursor-pointer rounded-md border px-3 py-2.5 text-left text-sm font-medium transition-colors focus-ring",
                       active ? "border-primary bg-primary/10 text-primary" : "border-border hover:bg-muted"
                     )}
                   >
@@ -266,7 +266,7 @@ function ChatPreview({ slug }: { slug?: string }) {
                       <button
                         key={opt}
                         onClick={() => send(opt)}
-                        className="rounded-full border border-border-strong px-2.5 py-1 text-xs font-medium hover:bg-muted"
+                        className="cursor-pointer rounded-full border border-border-strong px-2.5 py-1 text-xs font-medium hover:bg-muted"
                       >
                         {opt}
                       </button>

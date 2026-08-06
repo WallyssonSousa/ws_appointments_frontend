@@ -49,7 +49,7 @@ export function TimePicker({
       <button
         type="button"
         onClick={() => setOpen((v) => !v)}
-        className="flex w-full items-center gap-2 rounded-md border border-border bg-surface px-3 py-2 text-sm text-left focus-ring hover:border-border-strong"
+        className="flex w-full cursor-pointer items-center gap-2 rounded-md border border-border bg-surface px-3 py-2 text-sm text-left focus-ring hover:border-border-strong"
       >
         <Clock className="h-4 w-4 text-muted-foreground shrink-0" />
         <span className={cn(!value && "text-muted-foreground")}>{value || placeholder}</span>
@@ -67,7 +67,7 @@ export function TimePicker({
                   setOpen(false);
                 }}
                 className={cn(
-                  "block w-full rounded-md px-3 py-1.5 text-left text-sm hover:bg-muted focus-ring",
+                  "block w-full cursor-pointer rounded-md px-3 py-1.5 text-left text-sm hover:bg-muted focus-ring",
                   value === slot && "bg-primary/10 text-primary font-medium"
                 )}
               >

@@ -40,7 +40,7 @@ export default function PublicBookingPage() {
   const [submitting, setSubmitting] = useState(false);
   const [submitError, setSubmitError] = useState<string | null>(null);
 
-  const primaryColor = profile?.primaryColor || "#B5502F";
+  const primaryColor = profile?.primaryColor || "#6E1F2B";
 
   useEffect(() => {
     Promise.all([publicBookingApi.getProfile(slug), publicBookingApi.getServices(slug)])
@@ -157,7 +157,7 @@ export default function PublicBookingPage() {
                       setSelectedService(s);
                       setStep("datetime");
                     }}
-                    className="flex w-full items-center justify-between rounded-lg border border-border bg-surface px-4 py-3.5 text-left transition-colors hover:border-border-strong focus-ring"
+                    className="flex w-full cursor-pointer items-center justify-between rounded-lg border border-border bg-surface px-4 py-3.5 text-left transition-colors hover:border-border-strong focus-ring"
                   >
                     <div>
                       <p className="text-body font-medium">{s.name}</p>
@@ -181,7 +181,7 @@ export default function PublicBookingPage() {
             <button
               type="button"
               onClick={() => setStep("service")}
-              className="flex items-center gap-1.5 text-sm font-medium text-secondary hover:text-foreground"
+              className="flex cursor-pointer items-center gap-1.5 text-sm font-medium text-secondary hover:text-foreground"
             >
               <ChevronLeft className="h-4 w-4" />
               Trocar serviço
@@ -206,7 +206,7 @@ export default function PublicBookingPage() {
                       type="button"
                       onClick={() => setSelectedSlot(slot.startTime)}
                       className={cn(
-                        "rounded-md border px-2 py-2 text-sm font-medium transition-colors focus-ring",
+                        "cursor-pointer rounded-md border px-2 py-2 text-sm font-medium transition-colors focus-ring",
                         selectedSlot === slot.startTime ? "text-white" : "border-border hover:bg-muted"
                       )}
                       style={selectedSlot === slot.startTime ? { background: primaryColor, borderColor: primaryColor } : undefined}
@@ -228,7 +228,7 @@ export default function PublicBookingPage() {
             <button
               type="button"
               onClick={() => setStep("datetime")}
-              className="flex items-center gap-1.5 text-sm font-medium text-secondary hover:text-foreground"
+              className="flex cursor-pointer items-center gap-1.5 text-sm font-medium text-secondary hover:text-foreground"
             >
               <ChevronLeft className="h-4 w-4" />
               Trocar data e horário

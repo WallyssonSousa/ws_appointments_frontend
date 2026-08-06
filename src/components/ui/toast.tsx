@@ -61,7 +61,7 @@ export function ToastProvider({ children }: { children: React.ReactNode }) {
               </div>
               <button
                 onClick={() => dismiss(t.id)}
-                className="text-muted-foreground hover:text-foreground focus-ring rounded"
+                className="cursor-pointer text-muted-foreground hover:text-foreground focus-ring rounded"
                 aria-label="Fechar notificação"
               >
                 <X className="h-3.5 w-3.5" />

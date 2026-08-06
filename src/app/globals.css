@@ -10,9 +10,9 @@
   --border-strong: #d9cec0;
 
   /* ---- Marca ---- */
-  --primary: #b5502f;
-  --primary-hover: #9c4227;
-  --primary-foreground: #fff8f3;
+  --primary: #6e1f2b;
+  --primary-hover: #591824;
+  --primary-foreground: #fdf3f2;
 
   --secondary: #6b5b4d;
   --secondary-foreground: #fff8f3;
@@ -31,7 +31,7 @@
   /* ---- Neutros ---- */
   --muted: #f1ebe2;
   --muted-foreground: #8a7f73;
-  --ring: #b5502f;
+  --ring: #6e1f2b;
 
   --radius-sm: 0.375rem;
   --radius-md: 0.625rem;
@@ -229,4 +229,63 @@ body {
 }
 .slide-in-right {
   animation: slide-in-right 220ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* ============ Landing page: texturas e detalhes autorais ============ */
+
+/* Grão sutil de papel, para tirar o "liso demais" de fundos chapados */
+.grain {
+  position: relative;
+}
+.grain::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.5;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.35'/%3E%3C/svg%3E");
+}
+
+@keyframes float-slow {
+  0%,
+  100% {
+    transform: translateY(0) rotate(var(--float-rot, -2deg));
+  }
+  50% {
+    transform: translateY(-10px) rotate(var(--float-rot, -2deg));
+  }
+}
+.float-slow {
+  animation: float-slow 7s ease-in-out infinite;
+}
+
+@keyframes marquee-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+.marquee-track {
+  animation: marquee-scroll 26s linear infinite;
+}
+
+.paper-tag {
+  filter: drop-shadow(0 6px 10px rgba(34, 29, 26, 0.12));
+}
+
+/* Sublinhado desenhado à mão sob a palavra de destaque do título */
+.hand-underline {
+  position: relative;
+  white-space: nowrap;
+}
+.hand-underline svg {
+  position: absolute;
+  left: -2%;
+  bottom: -0.18em;
+  width: 104%;
+  height: 0.35em;
+  color: var(--primary);
 }

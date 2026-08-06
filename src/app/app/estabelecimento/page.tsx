@@ -32,7 +32,7 @@ export default function EstablishmentPage() {
   const [city, setCity] = useState("");
   const [state, setState] = useState("");
   const [zipCode, setZipCode] = useState("");
-  const [primaryColor, setPrimaryColor] = useState("#B5502F");
+  const [primaryColor, setPrimaryColor] = useState("#6E1F2B");
   const [secondaryColor, setSecondaryColor] = useState("#6B5B4D");
   const [savingInfo, setSavingInfo] = useState(false);
   const [savingIdentity, setSavingIdentity] = useState(false);
@@ -50,7 +50,7 @@ export default function EstablishmentPage() {
       setCity(establishment.city ?? "");
       setState(establishment.state ?? "");
       setZipCode(establishment.zipCode ?? "");
-      setPrimaryColor(establishment.primaryColor ?? "#B5502F");
+      setPrimaryColor(establishment.primaryColor ?? "#6E1F2B");
       setSecondaryColor(establishment.secondaryColor ?? "#6B5B4D");
     }
   }, [establishment]);
@@ -311,7 +311,7 @@ export default function EstablishmentPage() {
                   </div>
                   <button
                     type="button"
-                    className="mt-4 rounded-md px-4 py-2 text-sm font-medium text-white"
+                    className="mt-4 cursor-pointer rounded-md px-4 py-2 text-sm font-medium text-white"
                     style={{ background: primaryColor }}
                   >
                     Agendar horário

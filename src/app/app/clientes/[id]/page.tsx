@@ -82,7 +82,7 @@ export default function CustomerDetailPage() {
       <button
         type="button"
         onClick={() => router.push("/app/clientes")}
-        className="flex items-center gap-1.5 text-sm font-medium text-secondary hover:text-foreground"
+        className="flex cursor-pointer items-center gap-1.5 text-sm font-medium text-secondary hover:text-foreground"
       >
         <ArrowLeft className="h-4 w-4" />
         Voltar para clientes
